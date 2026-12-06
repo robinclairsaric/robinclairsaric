@@ -47,13 +47,13 @@ checks and the same cost model.
 
 | | |
 |---|---|
-| **Venues** | 22 venue adapters — CEX, DEX and TradFi brokerage |
-| **Codebase** | ~1.62M lines of Rust in 2,044 files |
-| **Tests** | 26,069 unit and async test functions · 72 property-based test blocks |
-| **Benchmarks** | 76 Criterion benchmark programs |
+| **Venues** | 32 venue adapters — CEX, DEX and TradFi brokerage |
+| **Codebase** | ~2.39M lines of Rust in 3,786 files |
+| **Tests** | 34,564 unit and async test functions · 73 property-based test blocks |
+| **Benchmarks** | 103 Criterion benchmark programs |
 | **Status** | pre-production |
 
-<sub>Figures counted from the source tree (snapshot of 2026-11-05) with the same definitions as before, over the Rust workspace.</sub>
+<sub>Figures counted from the source tree (snapshot of 2026-12-06) with the same definitions as before, over the Rust workspace.</sub>
 
 The source is private. An architecture and code walkthrough is available under NDA on request.
 
