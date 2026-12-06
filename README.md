@@ -48,8 +48,8 @@ checks and the same cost model.
 | | |
 |---|---|
 | **Venues** | 32 venue adapters — CEX, DEX, prediction markets, betting exchanges, TradFi brokerage, on-chain staking and lending |
-| **Codebase** | ~2.39M lines of Rust in 3,786 files |
-| **Tests** | 34,564 unit and async test functions · 73 property-based test blocks |
+| **Codebase** | ~2.38M lines of Rust in 3,781 files |
+| **Tests** | 34,474 unit and async test functions · 73 property-based test blocks |
 | **Benchmarks** | 103 Criterion benchmark programs |
 | **Status** | pre-production |
 
