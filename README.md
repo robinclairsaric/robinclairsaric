@@ -24,8 +24,8 @@
 ### Areas of work
 
 - **Trading systems in Rust** — hexagonal architecture, domain-driven design, CQRS, event-driven pipelines.
-- **Cross-venue, multi-asset execution** — centralized and decentralized exchanges and a TradFi brokerage,
-  unified behind one domain model.
+- **Cross-venue, multi-asset execution** — centralized and decentralized exchanges, prediction markets, betting exchanges,
+  a TradFi brokerage and on-chain staking, lending and yield protocols, unified behind one domain model.
 - **Pricing** — options (Black-Scholes, implied volatility, term structure), perpetual funding, outcome
   pricing, and cost models that refuse to trade rather than guess when an input is missing.
 - **Performance engineering** — allocation-free hot paths, Criterion-measured changes.
@@ -47,7 +47,7 @@ checks and the same cost model.
 
 | | |
 |---|---|
-| **Venues** | 32 venue adapters — CEX, DEX and TradFi brokerage |
+| **Venues** | 32 venue adapters — CEX, DEX, prediction markets, betting exchanges, TradFi brokerage, on-chain staking and lending |
 | **Codebase** | ~2.39M lines of Rust in 3,786 files |
 | **Tests** | 34,564 unit and async test functions · 73 property-based test blocks |
 | **Benchmarks** | 103 Criterion benchmark programs |
